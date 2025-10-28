@@ -1,6 +1,7 @@
 {
 	"extends": "./.svelte-kit/tsconfig.json",
 	"compilerOptions": {
+		"lib": ["DOM", "DOM.Iterable", "deno.window"],
 		"allowJs": true,
 		"checkJs": true,
 		"esModuleInterop": true,

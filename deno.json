@@ -1,0 +1,6 @@
+{
+  "exclude": [
+    ".svelte-kit/generated",
+    ".svelte-kit/output"
+  ]
+}
